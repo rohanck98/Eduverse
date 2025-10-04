@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "subject-anatomy",
+      "description": "An artistic rendering of human anatomy.",
+      "imageUrl": "https://images.unsplash.com/photo-1597163182295-0632d20f7498?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxodW1hbiUyMGFuYXRvbXl8ZW58MHx8fHwxNzU5MDQ0MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "human anatomy"
+    },
+    {
+      "id": "subject-astronomy",
+      "description": "A vibrant nebula in deep space.",
+      "imageUrl": "https://images.unsplash.com/photo-1570862282561-58e3d078eb2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmVidWxhJTIwc3BhY2V8ZW58MHx8fHwxNzU4OTUwODc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nebula space"
+    },
+    {
+      "id": "subject-chemistry",
+      "description": "Glass beakers with colorful chemical solutions.",
+      "imageUrl": "https://images.unsplash.com/photo-1582560475093-ba66accbc424?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGVtaXN0cnklMjBsYWJ8ZW58MHx8fHwxNzU5MDQ0MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chemistry lab"
+    },
+    {
+      "id": "subject-physics",
+      "description": "An illustration of an atom's nucleus and electrons.",
+      "imageUrl": "https://images.unsplash.com/photo-1707135719544-ce905e45f2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhdG9tJTIwcGh5c2ljc3xlbnwwfHx8fDE3NTkwNDQwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "atom physics"
+    },
+    {
+      "id": "subject-biology",
+      "description": "A close-up of a plant cell structure.",
+      "imageUrl": "https://images.unsplash.com/photo-1576086639808-ddfd21aa668c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjZWxsJTIwYmlvbG9neXxlbnwwfHx8fDE3NTkwNDQwMTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cell biology"
+    },
+    {
+      "id": "subject-math",
+      "description": "Abstract geometric patterns and shapes.",
+      "imageUrl": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnZW9tZXRyaWMlMjBwYXR0ZXJufGVufDB8fHx8MTc1OTA0MjQ2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric pattern"
+    },
+    {
+      "id": "subject-history",
+      "description": "Ancient ruins of a historical civilization.",
+      "imageUrl": "https://images.unsplash.com/photo-1513733582371-0adb4dac50f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmNpZW50JTIwcnVpbnN8ZW58MHx8fHwxNzU4OTk1NDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient ruins"
+    },
+    {
+      "id": "subject-first-aid",
+      "description": "A first aid kit with medical supplies.",
+      "imageUrl": "https://images.unsplash.com/photo-1609571978320-67017be39400?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaXJzdGFpZCUyMGtpdHxlbnwwfHx8fDE3NTg5OTkzMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "firstaid kit"
+    },
+    {
+      "id": "user-avatar",
+      "description": "A placeholder avatar for a user profile.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkwMTExOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
+}
